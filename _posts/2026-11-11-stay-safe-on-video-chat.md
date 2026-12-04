@@ -14,7 +14,6 @@ tags: [online-safety]
 image: "/assets/images/posts/stay-safe-on-video-chat/hero.svg"
 hero_image: "/assets/images/posts/stay-safe-on-video-chat/hero.svg"
 hero_alt: "How to Stay Safe When Video Chatting with Strangers"
-hero_caption: "Original cover for this essay."
 ---
 
 OmegleChat is for adults 18 and over. Do not use it if you are younger, and do not keep a conversation going if you believe the other person is a minor. End it and use Report. Do not investigate.

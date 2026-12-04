@@ -14,7 +14,6 @@ tags: [meet-connect]
 image: "/assets/images/posts/questions-to-ask-a-stranger/hero.svg"
 hero_image: "/assets/images/posts/questions-to-ask-a-stranger/hero.svg"
 hero_alt: "Questions to Ask a Stranger on Video Chat"
-hero_caption: "Original cover for this essay."
 ---
 
 A good question can be answered without a biography. Use one, then listen. These are starters, not a script you have to finish.

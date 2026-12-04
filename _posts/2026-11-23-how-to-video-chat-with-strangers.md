@@ -14,7 +14,6 @@ tags: [random-video-chat]
 image: "/assets/images/posts/how-to-video-chat-with-strangers/hero.svg"
 hero_image: "/assets/images/posts/how-to-video-chat-with-strangers/hero.svg"
 hero_alt: "How to Video Chat with Strangers Online"
-hero_caption: "Original cover for this essay."
 ---
 
 Use a current browser on a phone or a computer. Chrome, Safari, Firefox, and the mobile browser are enough. You do not install an app for the OmegleChat website.

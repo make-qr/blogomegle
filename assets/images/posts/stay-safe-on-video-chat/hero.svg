@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
-<rect width="1200" height="675" fill="hsl(286,42%,16%)"/>
-<circle cx="980" cy="140" r="110" fill="hsl(310,55%,62%)"/>
-<circle cx="160" cy="520" r="80" fill="hsl(334,40%,40%)"/>
-<rect x="80" y="210" width="420" height="10" rx="5" fill="hsl(286,50%,70%)" opacity="0.8"/><rect x="98" y="238" width="390" height="10" rx="5" fill="hsl(298,50%,70%)" opacity="0.8"/><rect x="116" y="266" width="360" height="10" rx="5" fill="hsl(310,50%,70%)" opacity="0.8"/><rect x="134" y="294" width="330" height="10" rx="5" fill="hsl(322,50%,70%)" opacity="0.8"/><rect x="152" y="322" width="300" height="10" rx="5" fill="hsl(334,50%,70%)" opacity="0.8"/>
-<text x="80" y="430" fill="#f6f1ff" font-family="Georgia, serif" font-size="64">Stay safe</text>
+<rect width="1200" height="675" fill="#1e1033"/>
+<rect x="0" y="0" width="16" height="675" fill="#f5d0fe"/>
+<text x="84" y="120" fill="#f5d0fe" font-family="Georgia, serif" font-size="28" letter-spacing="3">SAFETY</text>
+<text x="84" y="220" fill="#f8f5ff" font-family="Georgia, serif" font-size="54">How to Stay Safe When</text>
+<text x="84" y="286" fill="#f8f5ff" font-family="Georgia, serif" font-size="54">Video Chatting with</text>
+<text x="84" y="352" fill="#f8f5ff" font-family="Georgia, serif" font-size="54">Strangers</text>
 </svg>

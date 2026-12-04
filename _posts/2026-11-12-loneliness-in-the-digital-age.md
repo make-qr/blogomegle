@@ -14,7 +14,6 @@ tags: [social-psychology]
 image: "/assets/images/posts/loneliness-in-the-digital-age/hero.svg"
 hero_image: "/assets/images/posts/loneliness-in-the-digital-age/hero.svg"
 hero_alt: "Why Loneliness Shows Up in a Connected Day"
-hero_caption: "Original cover for this essay."
 ---
 
 Loneliness is the gap between the contact you have and the contact you can count on. A day full of notifications can still have that gap. The messages arrive, and none of them would change if you went quiet.

@@ -14,7 +14,6 @@ tags: [online-safety]
 image: "/assets/images/posts/privacy-tips-for-chat/hero.svg"
 hero_image: "/assets/images/posts/privacy-tips-for-chat/hero.svg"
 hero_alt: "What Not to Share on a Random Chat"
-hero_caption: "Original cover for this essay."
 ---
 
 Privacy on a random chat is a set of refusals you can say politely.

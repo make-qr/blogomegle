@@ -14,7 +14,6 @@ tags: [social-psychology]
 image: "/assets/images/posts/why-people-talk-to-strangers/hero.svg"
 hero_image: "/assets/images/posts/why-people-talk-to-strangers/hero.svg"
 hero_alt: "Why Do People Enjoy Talking to Strangers?"
-hero_caption: "Original cover for this essay."
 ---
 
 People talk to strangers because a stranger has not sorted them yet. A friend already knows the job, the breakup, the opinion you are tired of repeating. A stranger meets the sentence you choose today.

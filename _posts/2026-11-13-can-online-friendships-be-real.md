@@ -14,7 +14,6 @@ tags: [social-psychology]
 image: "/assets/images/posts/can-online-friendships-be-real/hero.svg"
 hero_image: "/assets/images/posts/can-online-friendships-be-real/hero.svg"
 hero_alt: "Can Online Friendships Become Real Friendships?"
-hero_caption: "Original cover for this essay."
 ---
 
 Yes, with a condition. An online friendship is real when missing the person would matter, and when you both behave as if it would. A good hour is not that yet.

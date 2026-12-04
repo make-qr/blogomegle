@@ -14,7 +14,6 @@ tags: [culture-people]
 image: "/assets/images/posts/talking-across-cultures/hero.svg"
 hero_image: "/assets/images/posts/talking-across-cultures/hero.svg"
 hero_alt: "How to Talk with Someone from Another Culture"
-hero_caption: "Original cover for this essay."
 ---
 
 A cultural difference is not a quiz you can win. It is a habit you do not share yet: how long a pause lasts, whether a direct no is polite, whether lunch is a meeting or a break.

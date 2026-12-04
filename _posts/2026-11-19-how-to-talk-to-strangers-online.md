@@ -14,7 +14,6 @@ tags: [meet-connect]
 image: "/assets/images/posts/how-to-talk-to-strangers-online/hero.svg"
 hero_image: "/assets/images/posts/how-to-talk-to-strangers-online/hero.svg"
 hero_alt: "How to Talk to Strangers Online"
-hero_caption: "Original cover for this essay."
 ---
 
 Talking to a stranger online is a skill, and it is ordinary. You already do a smaller version with a cashier or a seatmate. The screen removes the shared room, so you have to offer the room yourself.

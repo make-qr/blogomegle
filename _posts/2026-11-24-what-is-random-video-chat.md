@@ -14,7 +14,6 @@ tags: [random-video-chat]
 image: "/assets/images/posts/what-is-random-video-chat/hero.svg"
 hero_image: "/assets/images/posts/what-is-random-video-chat/hero.svg"
 hero_alt: "What Is Random Video Chat and How Does It Work?"
-hero_caption: "Original cover for this essay."
 ---
 
 A random video chat is a live camera conversation with one stranger at a time. You do not pick the person from a profile grid. A matcher pairs you with someone else who is waiting in a compatible line.

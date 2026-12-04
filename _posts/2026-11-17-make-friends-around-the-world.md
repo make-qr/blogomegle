@@ -14,7 +14,6 @@ tags: [meet-connect]
 image: "/assets/images/posts/make-friends-around-the-world/hero.svg"
 hero_image: "/assets/images/posts/make-friends-around-the-world/hero.svg"
 hero_alt: "How to Make Friends with People Around the World"
-hero_caption: "Original cover for this essay."
 ---
 
 Meeting someone from another country is easy on a random chat. Becoming friends with them is slower. Friendship is repetition plus reliability. One sparkling call is not that.

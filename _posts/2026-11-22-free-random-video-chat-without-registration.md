@@ -14,7 +14,6 @@ tags: [random-video-chat]
 image: "/assets/images/posts/free-random-video-chat-without-registration/hero.svg"
 hero_image: "/assets/images/posts/free-random-video-chat-without-registration/hero.svg"
 hero_alt: "Free Random Video Chat Without Registration"
-hero_caption: "Original cover for this essay."
 ---
 
 "No registration" means you do not create an email login to start. On OmegleChat you open the site, pick video or text, confirm your year of birth, and wait for one other adult.

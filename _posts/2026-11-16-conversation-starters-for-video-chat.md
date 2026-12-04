@@ -14,7 +14,6 @@ tags: [meet-connect]
 image: "/assets/images/posts/conversation-starters-for-video-chat/hero.svg"
 hero_image: "/assets/images/posts/conversation-starters-for-video-chat/hero.svg"
 hero_alt: "Conversation Starters for a Random Video Chat"
-hero_caption: "Original cover for this essay."
 ---
 
 On video, silence feels longer than it is. Have three openers you can say without performing.

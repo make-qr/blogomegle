@@ -14,7 +14,6 @@ tags: [random-video-chat]
 image: "/assets/images/posts/how-to-choose-a-random-video-chat/hero.svg"
 hero_image: "/assets/images/posts/how-to-choose-a-random-video-chat/hero.svg"
 hero_alt: "How to Choose a Random Video Chat Site"
-hero_caption: "Original cover for this essay."
 ---
 
 People search for the "best" random video chat site because the category is crowded and uneven. A ranking that pretends to have tested every brand this week is usually an ad. Use a checklist instead.

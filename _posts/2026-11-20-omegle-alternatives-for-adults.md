@@ -14,7 +14,6 @@ tags: [random-video-chat]
 image: "/assets/images/posts/omegle-alternatives-for-adults/hero.svg"
 hero_image: "/assets/images/posts/omegle-alternatives-for-adults/hero.svg"
 hero_alt: "Omegle Alternatives for Adults, Without the Confusion"
-hero_caption: "Original cover for this essay."
 ---
 
 Omegle was a random chat website. It shut down in November 2023. The founder said the cost of lawsuits and abuse on the platform made it impossible to continue. That company is gone. A site that uses the word Omegle in its domain is not automatically that company, and it should say so.
