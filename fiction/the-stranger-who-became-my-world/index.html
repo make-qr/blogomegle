@@ -3,8 +3,6 @@ layout: page
 title: "The Stranger Who Became My World"
 description: "Meet Daniel and Emma in an original romance serial about two strangers who find each other online and have to decide what comes next."
 permalink: /fiction/the-stranger-who-became-my-world/
-noindex: true
-sitemap: false
 ---
 <style>
   .fiction-hero{padding:clamp(1.25rem,5vw,3rem);border:1px solid #75495f;border-radius:1.2rem;background:radial-gradient(ellipse at 100% 0%,#532f46,#2c1c2a 65%);color:#fff5ed}
@@ -23,6 +21,12 @@ sitemap: false
 </section>
 <section class="fiction-contents" aria-labelledby="fiction-contents-title">
   <h2 id="fiction-contents-title">Episode guide</h2>
-  <p>Episodes 1 and 2 are being prepared for the English release. This is where new episodes will appear, in reading order.</p>
+  <p>Start with Episode 1, or pick up where you left off. English opens by default; each episode is also available in Vietnamese, Spanish, French, and Portuguese.</p>
+  <ol class="fiction-episode-list">
+    {% for episode in site.data.fiction_episodes %}
+    {% capture episode_root %}{{ page.url }}episode-{{ episode.id }}/{% endcapture %}
+    <li><a href="{{ episode_root | relative_url }}">Episode {{ forloop.index }}: {{ episode.title | escape }}</a></li>
+    {% endfor %}
+  </ol>
 </section>
 <a class="fiction-back" href="{{ '/' | relative_url }}">← Back to the blog</a>

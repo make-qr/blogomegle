@@ -1,0 +1,9 @@
+{% if page.fiction_id %}
+  {% assign fiction_root = '/fiction/the-stranger-who-became-my-world/' %}
+  {% for locale in site.data.fiction_languages %}
+    {% capture fiction_alternate %}{{ fiction_root }}{% unless locale.code == 'en' %}{{ locale.code }}/{% endunless %}episode-{{ page.fiction_id }}/{% endcapture %}
+<link rel="alternate" hreflang="{{ locale.code }}" href="{{ fiction_alternate | absolute_url }}">
+  {% endfor %}
+  {% capture fiction_default %}{{ fiction_root }}episode-{{ page.fiction_id }}/{% endcapture %}
+<link rel="alternate" hreflang="x-default" href="{{ fiction_default | absolute_url }}">
+{% endif %}

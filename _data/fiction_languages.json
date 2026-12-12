@@ -1,0 +1,52 @@
+[
+  {
+    "code": "en",
+    "name": "English",
+    "episode": "Episode",
+    "languages": "Languages",
+    "guide": "Episode guide",
+    "previous": "Previous episode",
+    "next": "Next episode",
+    "navigation": "Series navigation"
+  },
+  {
+    "code": "vi",
+    "name": "Tiếng Việt",
+    "episode": "Tập",
+    "languages": "Ngôn ngữ",
+    "guide": "Mục lục",
+    "previous": "Tập trước",
+    "next": "Tập tiếp",
+    "navigation": "Điều hướng truyện"
+  },
+  {
+    "code": "es",
+    "name": "Español",
+    "episode": "Episodio",
+    "languages": "Idiomas",
+    "guide": "Índice de episodios",
+    "previous": "Episodio anterior",
+    "next": "Episodio siguiente",
+    "navigation": "Navegación de la serie"
+  },
+  {
+    "code": "fr",
+    "name": "Français",
+    "episode": "Épisode",
+    "languages": "Langues",
+    "guide": "Liste des épisodes",
+    "previous": "Épisode précédent",
+    "next": "Épisode suivant",
+    "navigation": "Navigation de la série"
+  },
+  {
+    "code": "pt",
+    "name": "Português",
+    "episode": "Episódio",
+    "languages": "Idiomas",
+    "guide": "Lista de episódios",
+    "previous": "Episódio anterior",
+    "next": "Próximo episódio",
+    "navigation": "Navegação da série"
+  }
+]

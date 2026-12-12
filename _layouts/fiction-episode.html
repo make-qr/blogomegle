@@ -1,0 +1,48 @@
+---
+layout: default
+---
+{% assign fiction_lang = site.data.fiction_languages | where: "code", page.lang | first %}
+{% assign number = page.fiction_number %}
+{% assign prev_index = number | minus: 2 %}
+{% assign next_index = number %}
+{% assign series = '/fiction/the-stranger-who-became-my-world/' %}
+{% assign prev_item = site.data.fiction_episodes[prev_index] %}
+{% assign next_item = site.data.fiction_episodes[next_index] %}
+<style>
+  .serial-reading {max-width:720px;margin:0 auto;padding:clamp(1rem,3vw,2rem) 0}
+  .serial-heading {border-bottom:1px solid var(--border);padding-bottom:1.2rem;margin-bottom:1.55rem}
+  .serial-label {font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+  .serial-heading h1 {font-family:var(--serif);font-size:clamp(2.1rem,5vw,3.5rem);line-height:1.1;margin:.25rem 0 .9rem;overflow-wrap:anywhere}
+  .serial-switch,.serial-next {display:flex;gap:.45rem .65rem;flex-wrap:wrap}
+  .serial-switch a,.serial-next a {display:inline-flex;align-items:center;min-height:44px;padding:.35rem .7rem;border:1px solid var(--border);border-radius:.65rem}
+  .serial-switch a[aria-current="page"] {background:#ffd0d9;color:#34202a}
+  .serial-body {font:clamp(1.05rem,2.3vw,1.2rem)/1.85 var(--serif);overflow-wrap:break-word}
+  .serial-body p {margin:0 0 1.1em}
+  .serial-next {border-top:1px solid var(--border);margin-top:2rem;padding:1rem 0}
+</style>
+<article class="serial-reading">
+  <header class="serial-heading">
+    <p class="serial-label"><a href="{{ series | relative_url }}" lang="en">The Stranger Who Became My World</a> · {{ fiction_lang.episode }} {{ number }}</p>
+    <h1>{{ page.fiction_title | escape }}</h1>
+    <nav class="serial-switch" aria-label="{{ fiction_lang.languages | escape }}">
+    {% for alternate in site.data.fiction_languages %}
+      {% capture localized %}{{ series }}{% unless alternate.code == 'en' %}{{ alternate.code }}/{% endunless %}episode-{{ page.fiction_id }}/{% endcapture %}
+      <a href="{{ localized | relative_url }}" lang="{{ alternate.code }}" hreflang="{{ alternate.code }}"{% if alternate.code == page.lang %} aria-current="page"{% endif %}>{{ alternate.name | escape }}</a>
+    {% endfor %}
+    </nav>
+  </header>
+  <div class="serial-body">{{ content }}</div>
+  <nav class="serial-next" aria-label="{{ fiction_lang.navigation | escape }}">
+    {% assign lang_path = '' %}
+    {% unless page.lang == 'en' %}{% assign lang_path = page.lang | append: '/' %}{% endunless %}
+    {% if number > 1 and prev_item %}
+      {% capture prev_url %}{{ series }}{{ lang_path }}episode-{{ prev_item.id }}/{% endcapture %}
+      <a href="{{ prev_url | relative_url }}">← {{ fiction_lang.previous | escape }}</a>
+    {% endif %}
+    <a href="{{ series | relative_url }}">{{ fiction_lang.guide | escape }}</a>
+    {% if next_item %}
+      {% capture next_url %}{{ series }}{{ lang_path }}episode-{{ next_item.id }}/{% endcapture %}
+      <a href="{{ next_url | relative_url }}">{{ fiction_lang.next | escape }} →</a>
+    {% endif %}
+  </nav>
+</article>
