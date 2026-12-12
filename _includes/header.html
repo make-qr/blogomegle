@@ -1,23 +1,14 @@
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="{{ '/' | relative_url }}">
-      <img
-        class="brand-logo"
-        src="{{ '/assets/images/logo-omegle.png' | relative_url }}"
-        alt="OmegleChat"
-        width="140"
-        height="36"
-        decoding="async"
-      >
-      <span class="brand-text">
-        <small>Blog</small>
-      </span>
+    <a class="brand blog-brand" href="{{ '/' | relative_url }}">
+      <img class="blog-brand-mark" src="{{ '/assets/images/omeglechat-blog-mark.svg' | relative_url }}" alt="" width="42" height="42" decoding="async">
+      <span class="blog-brand-wordmark"><strong>OmegleChat</strong><small>Blog</small></span>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
       <span></span><span></span><span></span>
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
-      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
       <a href="{{ '/random-video-chat/' | relative_url }}">Video chat</a>
       <a href="{{ '/meet-connect/' | relative_url }}">Meet</a>
       <a href="{{ '/culture-people/' | relative_url }}">Culture</a>

@@ -1,0 +1,7 @@
+.blog-brand { min-height:44px; gap:.62rem; }
+.blog-brand-mark { flex:0 0 42px; width:42px; height:42px; }
+.blog-brand-wordmark { display:flex; flex-direction:column; line-height:1.05; gap:.25rem; }
+.blog-brand-wordmark strong { color:#fff5ed; font:700 1.06rem/1 var(--sans); letter-spacing:-.025em; }
+.blog-brand-wordmark small { color:#ffc0ce; font:700 .66rem/1 var(--sans); text-transform:uppercase; letter-spacing:.16em; }
+.blog-brand:focus-visible { outline:2px solid #ffd6a6; outline-offset:4px; border-radius:6px; }
+.site-nav a[aria-current="page"] { color:var(--text); text-decoration:underline; text-underline-offset:.3em; }
