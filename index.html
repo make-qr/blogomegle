@@ -44,6 +44,24 @@ image: "/assets/images/editorial/late-night-texting-social.jpg"
   {% endif %}
 </section>
 
+{% assign collections = "Start here|Three practical reads for a better first conversation.|how-to-talk-to-strangers-online,questions-to-ask-a-stranger,stay-safe-on-video-chat::Worth a closer read|What happens after the first hello.|can-online-friendships-be-real,talking-across-cultures,loneliness-in-the-digital-age" | split: "::" %}
+{% for collection in collections %}
+  {% assign fields = collection | split: "|" %}
+  {% assign picks = fields[2] | split: "," %}
+  <section class="edition-shelf" aria-labelledby="reading-picks-{{ forloop.index }}">
+    <div class="edition-section-heading">
+      <div><h2 id="reading-picks-{{ forloop.index }}">{{ fields[0] | escape }}</h2><p>{{ fields[1] | escape }}</p></div>
+      <a class="edition-read" href="{{ '/posts/' | relative_url }}">All articles <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="post-card-grid">
+      {% for slug in picks %}
+        {% assign pick = site.posts | where: "slug", slug | first %}
+        {% if pick %}{% include post-card.html post=pick %}{% endif %}
+      {% endfor %}
+    </div>
+  </section>
+{% endfor %}
+
 <nav class="edition-topics" id="browse-topics" aria-labelledby="topics-title">
   <div class="edition-section-heading">
     <div><p class="edition-label">Find something to read</p><h2 id="topics-title">Browse by topic</h2></div>
@@ -57,32 +75,3 @@ image: "/assets/images/editorial/late-night-texting-social.jpg"
     <a href="{{ '/random-video-chat/' | relative_url }}"><strong>Video chat</strong><small>How it works and how to get comfortable on camera.</small></a>
   </div>
 </nav>
-
-{% include ad-leaderboard.html %}
-
-{% assign sections = "social-psychology|Connection|On friendships that start online and what keeps them going.,meet-connect|Meet and connect|Practical ideas for the first minute and what comes after.,online-safety|Online safety|Boundaries and small choices that make a difference.,culture-people|Culture and people|A different background can change how the same words land.,random-video-chat|Random video chat|Plain answers before you turn on your camera." | split: "," %}
-{% for section in sections %}
-  {% assign fields = section | split: "|" %}
-  {% assign pillar = fields[0] %}
-  {% assign posts = site.posts | where: "pillar", pillar %}
-  {% assign section_url = '/' | append: pillar | append: '/' %}
-  {% assign shown = 0 %}
-  {% capture cards %}
-    {% for post in posts %}
-      {% unless featured and post.url == featured.url %}
-        {% include post-card.html post=post %}
-        {% assign shown = shown | plus: 1 %}
-        {% if shown >= 3 %}{% break %}{% endif %}
-      {% endunless %}
-    {% endfor %}
-  {% endcapture %}
-  {% if shown > 0 %}
-  <section class="edition-shelf" aria-labelledby="shelf-{{ pillar }}">
-    <div class="edition-section-heading">
-      <div><h2 id="shelf-{{ pillar }}">{{ fields[1] | escape }}</h2><p>{{ fields[2] | escape }}</p></div>
-      <a class="edition-read" href="{{ section_url | relative_url }}" aria-label="See all articles in {{ fields[1] | escape }}">See all <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="post-card-grid">{{ cards }}</div>
-  </section>
-  {% endif %}
-{% endfor %}

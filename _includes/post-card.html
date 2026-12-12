@@ -7,9 +7,13 @@
   {% assign card_title = post.title | split: ' — ' | first %}
 {% endif %}
 <article class="post-card">
-  {% include post-cover.html post=post %}
+  {% if post.card_image %}
+    {% assign cover_src = post.card_image | relative_url %}
+  {% else %}
+    {% include post-cover.html post=post %}
+  {% endif %}
   <a class="post-card-image" href="{{ post.url | relative_url }}" aria-hidden="true" tabindex="-1">
-    <img src="{{ cover_src }}" alt="{{ post.hero_alt | default: post.title | escape }}" loading="lazy" width="400" height="225">
+    <img src="{{ cover_src }}" alt="{{ post.card_image_alt | default: post.hero_alt | default: post.title | escape }}" loading="lazy" width="400" height="225">
   </a>
   <div class="post-card-body">
     {% if post.series_name %}

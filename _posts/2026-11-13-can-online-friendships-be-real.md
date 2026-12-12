@@ -12,6 +12,8 @@ pillar: social-psychology
 format: article
 tags: [social-psychology]
 image: "/assets/images/posts/can-online-friendships-be-real/hero.svg"
+card_image: "/assets/images/posts/can-online-friendships-be-real/friends-video-call.webp"
+card_image_alt: "Two friends smile during a video call from a kitchen table at dusk."
 hero_image: "/assets/images/posts/can-online-friendships-be-real/hero.svg"
 hero_alt: "Can Online Friendships Become Real Friendships?"
 ---

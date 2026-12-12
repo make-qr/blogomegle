@@ -12,6 +12,8 @@ pillar: social-psychology
 format: article
 tags: [social-psychology]
 image: "/assets/images/posts/we-talk-every-night/hero.svg"
+card_image: "/assets/images/editorial/late-night-texting-480.webp"
+card_image_alt: "A mug and a glowing phone on a rainy windowsill at night."
 hero_image: "/assets/images/posts/we-talk-every-night/hero.svg"
 hero_alt: "Illustration of two mugs beside overlapping message bubbles at night."
 ---
