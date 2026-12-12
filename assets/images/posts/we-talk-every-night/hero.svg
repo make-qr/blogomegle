@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<title>Two mugs and a late-night conversation</title>
+<defs><linearGradient id="night" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#251728"/><stop offset="1" stop-color="#66314e"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#night)"/>
+<circle cx="1015" cy="96" r="74" fill="#eabac2" opacity=".16"/><circle cx="1000" cy="84" r="48" fill="#f6d2ba"/>
+<circle cx="166" cy="143" r="5" fill="#eabac2"/><circle cx="208" cy="99" r="3" fill="#eabac2"/><circle cx="862" cy="115" r="4" fill="#eabac2"/>
+<path d="M104 455h992v175H104z" fill="#362034"/><path d="M104 455h992v9H104z" fill="#8c5268"/>
+<g fill="#efbaae"><rect x="215" y="336" width="149" height="119" rx="26"/><path d="M360 353a39 39 0 1 1 0 75v-15a24 24 0 1 0 0-45z"/></g>
+<g fill="#c188ac"><rect x="815" y="356" width="149" height="99" rx="24"/><path d="M818 370a34 34 0 1 0 0 65v-14a20 20 0 1 1 0-37z"/></g>
+<path d="M316 248c-26 21 14 44-8 70M270 253c-24 18 14 38-7 54M886 275c26 18-14 39 7 62" stroke="#f2d9d5" stroke-width="5" stroke-linecap="round" fill="none" opacity=".45"/>
+<path d="M457 168h212q27 0 27 27v45q0 27-27 27H486l-48 26 17-26q-25-1-25-27v-45q0-27 27-27z" fill="#f7e3d7"/>
+<path d="M588 288h169q25 0 25 25v30q0 24-23 25l13 23-41-23H588q-25 0-25-25v-30q0-25 25-25z" fill="#c484ad"/>
+<g fill="#743f58"><circle cx="521" cy="216" r="8"/><circle cx="562" cy="216" r="8"/><circle cx="603" cy="216" r="8"/></g>
+<path d="M627 328h90" stroke="#4a2946" stroke-width="6" stroke-linecap="round" opacity=".65"/>
+</svg>
