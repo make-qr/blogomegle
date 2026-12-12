@@ -1,67 +1,81 @@
 ---
 layout: default
-title: The Human Connection
+title: "The Human Connection"
+description: "Read stories, essays, and practical guides about making friends, talking online, and staying safe. An independent blog from OmegleChat."
 full_width: true
 ---
+<style>{% include home-editorial.css %}</style>
 
-<section class="hero">
-  <p class="hero-kicker">The Human Connection</p>
-  <h1>Meet people. Talk. Practice.</h1>
-  <p class="hero-lead">Short essays and a simple English path. Read a topic, then talk with one person at a time. OmegleChat is not a class and not the old Omegle.</p>
-  <p class="hero-sub">Adults 18+ · Not affiliated with Omegle</p>
-  <p><a class="btn chat-cta-link" href="{{ site.chat_url }}" data-cta="chat" data-cta-placement="hero">Start a conversation</a></p>
+{% assign featured = site.posts | where: "slug", "we-talk-every-night" | first %}
+{% unless featured %}
+  {% assign featured = site.posts | where: "pillar", "social-psychology" | first %}
+{% endunless %}
+
+<section class="edition-hero" aria-labelledby="edition-title">
+  <div class="edition-intro">
+    <p class="edition-label"><span></span> The Human Connection</p>
+    <h1 id="edition-title">Good stories.<br>Better <em>conversations.</em></h1>
+    <p class="edition-lead">A small magazine about how strangers become friends, what gets lost in a text, and what it takes to feel close online.</p>
+    <div class="edition-actions">
+      <a class="edition-button" href="#browse-topics">Explore the blog <span aria-hidden="true">↓</span></a>
+      <a class="edition-quiet chat-cta-link" href="{{ site.chat_url }}" data-cta="chat" data-cta-placement="hero">Start chat <span aria-hidden="true">↗</span></a>
+    </div>
+    <p class="edition-note">Independent. Not affiliated with the original Omegle.</p>
+  </div>
+  {% if featured %}
+  <article class="edition-feature">
+    {% include post-cover.html post=featured %}
+    <img class="edition-feature-image" src="{{ cover_src }}" alt="{{ featured.hero_alt | default: featured.title | escape }}" width="1200" height="630" fetchpriority="high" decoding="async">
+    <div class="edition-feature-copy">
+      <p class="edition-label">Editor’s pick{% if featured.category %} <span aria-hidden="true">·</span> {{ featured.category | escape }}{% endif %}</p>
+      <h2><a href="{{ featured.url | relative_url }}">{{ featured.title | escape }}</a></h2>
+      <p>{{ featured.excerpt | strip_html | truncate: 155 | escape }}</p>
+      <a class="edition-read" href="{{ featured.url | relative_url }}" aria-label="Read {{ featured.title | escape }}">Read the feature <span aria-hidden="true">→</span></a>
+    </div>
+  </article>
+  {% endif %}
 </section>
+
+<nav class="edition-topics" id="browse-topics" aria-labelledby="topics-title">
+  <div class="edition-section-heading">
+    <div><p class="edition-label">Find something to read</p><h2 id="topics-title">Browse by topic</h2></div>
+    <a class="edition-read" href="{{ '/posts/' | relative_url }}">All articles <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="edition-topic-grid">
+    <a href="{{ '/social-psychology/' | relative_url }}"><strong>Connection</strong><small>Friendship, closeness, and the space between messages.</small></a>
+    <a href="{{ '/meet-connect/' | relative_url }}"><strong>Meet &amp; connect</strong><small>Find a first line or keep a good talk going.</small></a>
+    <a href="{{ '/online-safety/' | relative_url }}"><strong>Online safety</strong><small>Know what to share, what to keep private, and when to leave.</small></a>
+    <a href="{{ '/culture-people/' | relative_url }}"><strong>Culture &amp; people</strong><small>Conversations across backgrounds and borders.</small></a>
+    <a href="{{ '/random-video-chat/' | relative_url }}"><strong>Video chat</strong><small>How it works and how to get comfortable on camera.</small></a>
+    <a href="{{ '/english-practice/' | relative_url }}"><strong>English practice</strong><small>Simple words and short conversations to try.</small></a>
+  </div>
+</nav>
 
 {% include ad-leaderboard.html %}
 
-{% include category-pills.html active='all' %}
-
-<section class="pillar-grid">
-  <a class="pillar-card" href="{{ '/english-practice/' | relative_url }}">
-    <p class="label">Practice</p>
-    <h2>English, 10 words a day</h2>
-    <p>Learn ten words, then use them in a short conversation.</p>
-  </a>
-  <a class="pillar-card" href="{{ '/random-video-chat/' | relative_url }}">
-    <p class="label">Product</p>
-    <h2>Random video chat</h2>
-    <p>How a one-to-one browser chat works, and how to start.</p>
-  </a>
-  <a class="pillar-card" href="{{ '/meet-connect/' | relative_url }}">
-    <p class="label">People</p>
-    <h2>Meet and connect</h2>
-    <p>First messages and questions that keep a talk alive.</p>
-  </a>
-  <a class="pillar-card" href="{{ '/culture-people/' | relative_url }}">
-    <p class="label">World</p>
-    <h2>Culture and people</h2>
-    <p>What changes when the other person grew up somewhere else.</p>
-  </a>
-  <a class="pillar-card" href="{{ '/social-psychology/' | relative_url }}">
-    <p class="label">Why</p>
-    <h2>Connection</h2>
-    <p>Why people talk to strangers, and what a friendship needs.</p>
-  </a>
-  <a class="pillar-card" href="{{ '/online-safety/' | relative_url }}">
-    <p class="label">Trust</p>
-    <h2>Online safety</h2>
-    <p>What to keep private, when to leave, and Report versus Block.</p>
-  </a>
-</section>
-
-{% assign sections = "english-practice|English practice,random-video-chat|Random video chat,meet-connect|Meet and connect,culture-people|Culture and people,social-psychology|Connection,online-safety|Online safety" | split: "," %}
+{% assign sections = "social-psychology|Connection|On friendships that start online and what keeps them going.,meet-connect|Meet and connect|Practical ideas for the first minute and what comes after.,online-safety|Online safety|Boundaries and small choices that make a difference.,culture-people|Culture and people|A different background can change how the same words land.,random-video-chat|Random video chat|Plain answers before you turn on your camera.,english-practice|English practice|Short conversations and everyday vocabulary." | split: "," %}
 {% for section in sections %}
-  {% assign pair = section | split: "|" %}
-  {% assign pillar = pair[0] %}
-  {% assign heading = pair[1] %}
-  <section class="home-section">
-    <h2 class="section-title">{{ heading }}</h2>
-    <div class="post-card-grid">
-      {% for post in site.posts %}
-        {% if post.pillar == pillar %}
-          {% include post-card.html post=post %}
-        {% endif %}
-      {% endfor %}
+  {% assign fields = section | split: "|" %}
+  {% assign pillar = fields[0] %}
+  {% assign posts = site.posts | where: "pillar", pillar %}
+  {% assign section_url = '/' | append: pillar | append: '/' %}
+  {% assign shown = 0 %}
+  {% capture cards %}
+    {% for post in posts %}
+      {% unless featured and post.url == featured.url %}
+        {% include post-card.html post=post %}
+        {% assign shown = shown | plus: 1 %}
+        {% if shown >= 3 %}{% break %}{% endif %}
+      {% endunless %}
+    {% endfor %}
+  {% endcapture %}
+  {% if shown > 0 %}
+  <section class="edition-shelf" aria-labelledby="shelf-{{ pillar }}">
+    <div class="edition-section-heading">
+      <div><h2 id="shelf-{{ pillar }}">{{ fields[1] | escape }}</h2><p>{{ fields[2] | escape }}</p></div>
+      <a class="edition-read" href="{{ section_url | relative_url }}" aria-label="See all articles in {{ fields[1] | escape }}">See all <span aria-hidden="true">→</span></a>
     </div>
+    <div class="post-card-grid">{{ cards }}</div>
   </section>
+  {% endif %}
 {% endfor %}
