@@ -9,13 +9,31 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/blog.css?v=9">
-<style>.blog-brand { min-height:44px; gap:.62rem; }
-.blog-brand-mark { flex:0 0 42px; width:42px; height:42px; }
-.blog-brand-wordmark { display:flex; flex-direction:column; line-height:1.05; gap:.25rem; }
-.blog-brand-wordmark strong { color:#fff5ed; font:700 1.06rem/1 var(--sans); letter-spacing:-.025em; }
-.blog-brand-wordmark small { color:#ffc0ce; font:700 .66rem/1 var(--sans); text-transform:uppercase; letter-spacing:.16em; }
-.blog-brand:focus-visible { outline:2px solid #ffd6a6; outline-offset:4px; border-radius:6px; }
-.site-nav a[aria-current="page"] { color:var(--text); text-decoration:underline; text-underline-offset:.3em; }
+<style>.site-header .blog-header-inner { flex-wrap: nowrap; min-height: 58px; gap: .75rem; padding: 0 1.25rem; }
+.blog-brand { min-height:44px; gap:.55rem; flex:none; }
+.blog-brand-mark { flex:0 0 36px; width:36px; height:36px; }
+.blog-brand-wordmark { display:flex; flex-direction:column; line-height:1.05; gap:.2rem; }
+.blog-brand-wordmark strong { color:#fff5ed; font:700 1rem/1 var(--sans); letter-spacing:-.025em; }
+.blog-brand-wordmark small { color:#ffc0ce; font:700 .62rem/1 var(--sans); text-transform:uppercase; letter-spacing:.14em; }
+.blog-header-nav { display:flex; flex-wrap:nowrap; align-items:center; gap:clamp(.3rem, 2vw, 1.1rem); white-space:nowrap; font-size:.875rem; }
+.blog-header-link, .blog-header-chat { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 .3rem; }
+.blog-header-link { color:var(--text-muted); }
+.blog-header-link:hover, .blog-header-link[aria-current] { color:var(--text); text-decoration:underline; text-underline-offset:.25em; }
+.blog-header-chat { gap:.25rem; border-radius:.5rem; padding:0 .65rem; color:#321823; background:#ffd0d9; font-weight:700; }
+.blog-header-chat:hover { color:#321823; background:#ffe0e7; text-decoration:none; }
+.blog-brand:focus-visible, .blog-header-nav a:focus-visible { outline:2px solid #ffd6a6; outline-offset:2px; border-radius:6px; }
+@media (max-width: 420px) {
+  .site-header .blog-header-inner { gap:.35rem; padding-inline:.75rem; min-height:54px; }
+  .blog-brand { gap:.38rem; }
+  .blog-brand-mark { flex-basis:30px; width:30px; height:30px; }
+  .blog-brand-wordmark strong { font-size:.87rem; }
+  .blog-header-nav { gap:.22rem; font-size:.8rem; }
+  .blog-header-link { padding:0 .22rem; }
+  .blog-header-chat { padding:0 .45rem; }
+}
+@media (max-width: 300px) {
+  .blog-brand-wordmark { display:none; }
+}
 </style>
 
 
@@ -97,23 +115,15 @@
 </head>
 <body class="page-archive">
   <header class="site-header">
-  <div class="container header-inner">
-    <a class="brand blog-brand" href="/">
-      <img class="blog-brand-mark" src="/assets/images/omeglechat-blog-mark.svg" alt="" width="42" height="42" decoding="async">
+  <div class="container header-inner blog-header-inner">
+    <a class="brand blog-brand" href="/" aria-label="OmegleChat Blog home">
+      <img class="blog-brand-mark" src="/assets/images/omeglechat-blog-mark.svg" alt="" width="36" height="36" decoding="async">
       <span class="blog-brand-wordmark"><strong>OmegleChat</strong><small>Blog</small></span>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="site-nav" id="site-nav" aria-label="Main">
-      <a href="/">Home</a>
-      <a href="/random-video-chat/">Video chat</a>
-      <a href="/meet-connect/">Meet</a>
-      <a href="/culture-people/">Culture</a>
-      <a href="/social-psychology/">Connection</a>
-      <a href="/online-safety/">Safety</a>
-      <a href="/english-practice/">English</a>
-      <a href="https://omeglechat.online/" class="nav-cta chat-cta-link" data-cta="chat" data-cta-placement="nav">Start chat</a>
+    <nav class="blog-header-nav" aria-label="Main navigation">
+      <a class="blog-header-link" href="/posts/" aria-current="page">Articles</a>
+      <a class="blog-header-link" href="/online-safety/">Safety</a>
+      <a class="blog-header-chat chat-cta-link" href="https://omeglechat.online/" aria-label="Start chat" data-cta="chat" data-cta-placement="nav">Chat <span aria-hidden="true">↗</span></a>
     </nav>
   </div>
 </header>
