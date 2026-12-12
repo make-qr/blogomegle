@@ -18,6 +18,11 @@ hero_alt: "How to Talk with Someone from Another Culture"
 
 A cultural difference is not a quiz you can win. It is a habit you do not share yet: how long a pause lasts, whether a direct no is polite, whether lunch is a meeting or a break.
 
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/talking-across-cultures/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="A quiet moment on a call is followed by a simple question rather than an assumption.">
+  <figcaption>A short pause is something you can notice. What the pause means is something you can ask.</figcaption>
+</figure>
+
 On a video chat you will misread something. A delayed smile can be lag. A short answer can be caution, not coldness. Say what you noticed and ask. "I thought that pause meant you were done. Were you?" is better than a theory about their country.
 
 Do not open with politics, religion, or a joke about an accent. You do not know what that joke cost them last week. If they bring up home, follow their detail. If they do not, talk about the day you are both having.

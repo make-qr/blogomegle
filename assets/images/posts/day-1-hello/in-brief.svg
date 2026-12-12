@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+ <title>Say hello in two turns</title><rect width="720" height="420" rx="24" fill="#fffaf2"/>
+ <g font-family="system-ui, sans-serif"><text x="32" y="39" fill="#66433c" font-size="16" letter-spacing="2" font-weight="700">OMEGLECHAT BLOG · AT A GLANCE</text>
+ <text x="32" y="85" fill="#231a26" font-size="39" font-weight="700">Say hello in two turns</text>
+ <rect x="31" y="110" width="658" height="131" rx="18" fill="#fff" stroke="#66433c" stroke-opacity=".23"/>
+ <circle cx="99" cy="175" r="45" fill="#66433c"/><g transform="translate(69 145) scale(.93)" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12h40v31H33L20 53V43h-8zM22 24h20m-20 9h12"/></g>
+ <text x="163" y="150" fill="#66433c" font-size="23" font-weight="700">First speaker</text>
+ <text x="163" y="185" fill="#231a26" font-size="27">“Hello.</text><text x="163" y="215" fill="#231a26" font-size="27">My name is Mai.”</text>
+ <rect x="31" y="256" width="658" height="131" rx="18" fill="#fbdfce" stroke="#66433c" stroke-opacity=".23"/>
+ <circle cx="99" cy="321" r="45" fill="#66433c"/><g transform="translate(69 291) scale(.93)" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 52 12 33C-1 20 18 6 32 21 46 6 65 20 52 33z"/></g>
+ <text x="163" y="296" fill="#66433c" font-size="23" font-weight="700">Second speaker</text>
+ <text x="163" y="331" fill="#231a26" font-size="27">“Nice to meet</text><text x="163" y="361" fill="#231a26" font-size="27">you, Mai.”</text>
+ </g></svg>

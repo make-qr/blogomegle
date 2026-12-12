@@ -18,6 +18,11 @@ hero_alt: "What Not to Share on a Random Chat"
 
 Privacy on a random chat is a set of refusals you can say politely.
 
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/privacy-tips-for-chat/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="A privacy reminder to hide addresses, badges and account screens, and never share a verification code.">
+  <figcaption>Before a call, look both at what is in your frame and at what is open on any screen you might share.</figcaption>
+</figure>
+
 Do not give a full name. A first name is already optional. Do not give a phone number, a workplace, a school, or a neighborhood specific enough to walk to. Do not show mail, badges, or a screen with accounts open. Do not read out a verification code. Anyone who asks for a code is trying to enter something that belongs to you.
 
 Do not send a photo to prove you are real. The live camera is already a photo stream. An extra picture is a file you cannot get back. Do not accept a file you did not ask for.

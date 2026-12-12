@@ -30,6 +30,12 @@ This is practice for adults. It is not a certificate, not a class, and not a pro
 
 Stop after one conversation. Ten words that you used are worth more than thirty words you only read.
 
+
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/ten-words-a-day/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="The learning routine moves from reading and recalling words to speaking a dialogue from memory.">
+  <figcaption>Practise recall before moving on. A short exchange you can say is more useful than a long list you only recognize.</figcaption>
+</figure>
+
 ## The first days
 
 - [Day 1: hello](/english-practice/day-1-hello/). Name, country, and a greeting.

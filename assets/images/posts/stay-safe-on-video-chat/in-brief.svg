@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+ <title>A safer video call</title><rect width="720" height="420" rx="24" fill="#fbf6ff"/>
+ <g font-family="system-ui, sans-serif"><text x="32" y="39" fill="#4b375b" font-size="16" letter-spacing="2" font-weight="700">OMEGLECHAT BLOG · AT A GLANCE</text>
+ <text x="32" y="85" fill="#231a26" font-size="39" font-weight="700">A safer video call</text>
+ <rect x="31" y="110" width="658" height="131" rx="18" fill="#fff" stroke="#4b375b" stroke-opacity=".23"/>
+ <circle cx="99" cy="175" r="45" fill="#4b375b"/><g transform="translate(69 145) scale(.93)" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="16" width="34" height="30" rx="5"/><path d="m41 25 15-8v28l-15-8"/></g>
+ <text x="163" y="150" fill="#4b375b" font-size="23" font-weight="700">Before you join</text>
+ <text x="163" y="185" fill="#231a26" font-size="27">Check what is visible</text><text x="163" y="215" fill="#231a26" font-size="27">behind you.</text>
+ <rect x="31" y="256" width="658" height="131" rx="18" fill="#ece3fc" stroke="#4b375b" stroke-opacity=".23"/>
+ <circle cx="99" cy="321" r="45" fill="#4b375b"/><g transform="translate(69 291) scale(.93)" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M34 52H12V12h22m-8 20h30m-10-9 10 9-10 9"/></g>
+ <text x="163" y="296" fill="#4b375b" font-size="23" font-weight="700">If you feel unsafe</text>
+ <text x="163" y="331" fill="#231a26" font-size="27">Leave the call.</text><text x="163" y="361" fill="#231a26" font-size="27">Report when appropriate.</text>
+ </g></svg>

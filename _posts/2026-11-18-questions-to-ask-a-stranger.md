@@ -18,6 +18,11 @@ hero_alt: "Questions to Ask a Stranger on Video Chat"
 
 A good question can be answered without a biography. Use one, then listen. These are starters, not a script you have to finish.
 
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/questions-to-ask-a-stranger/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="Everyday topics are offered as alternatives to questions about private details.">
+  <figcaption>Try one question about taste or an ordinary day. If they don’t seem interested, change topics or end the conversation.</figcaption>
+</figure>
+
 The room. What can you see without turning around? Is it loud or quiet where you are? What did you eat last? Are you at a table or on a sofa?
 
 The day. What was the least important thing you did today? What are you avoiding? What time does your day actually start? Did anything small go right?

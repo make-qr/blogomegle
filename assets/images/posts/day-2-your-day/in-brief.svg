@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+ <title>Tell someone about your day</title><rect width="720" height="420" rx="24" fill="#fffaf2"/>
+ <g font-family="system-ui, sans-serif"><text x="32" y="39" fill="#66433c" font-size="16" letter-spacing="2" font-weight="700">OMEGLECHAT BLOG · AT A GLANCE</text>
+ <text x="32" y="85" fill="#231a26" font-size="39" font-weight="700">Tell someone about your day</text>
+ <rect x="31" y="110" width="658" height="131" rx="18" fill="#fff" stroke="#66433c" stroke-opacity=".23"/>
+ <circle cx="99" cy="175" r="45" fill="#66433c"/><g transform="translate(69 145) scale(.93)" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 4l5 19 19 9-19 6-5 22-6-22L7 32l19-9z"/></g>
+ <text x="163" y="150" fill="#66433c" font-size="23" font-weight="700">Morning</text>
+ <text x="163" y="185" fill="#231a26" font-size="27">“I work</text><text x="163" y="215" fill="#231a26" font-size="27">in the morning.”</text>
+ <rect x="31" y="256" width="658" height="131" rx="18" fill="#fbdfce" stroke="#66433c" stroke-opacity=".23"/>
+ <circle cx="99" cy="321" r="45" fill="#66433c"/><g transform="translate(69 291) scale(.93)" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="23"/><path d="M32 17v16l11 7"/></g>
+ <text x="163" y="296" fill="#66433c" font-size="23" font-weight="700">Evening</text>
+ <text x="163" y="331" fill="#231a26" font-size="27">“I walk</text><text x="163" y="361" fill="#231a26" font-size="27">in the evening.”</text>
+ </g></svg>

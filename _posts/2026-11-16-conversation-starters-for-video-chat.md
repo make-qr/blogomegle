@@ -18,6 +18,11 @@ hero_alt: "Conversation Starters for a Random Video Chat"
 
 On video, silence feels longer than it is. Have three openers you can say without performing.
 
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/conversation-starters-for-video-chat/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="One everyday question is followed by a deliberate pause for the other person to answer.">
+  <figcaption>Choose a line you would actually say. A pause after the question gives the other person room to answer.</figcaption>
+</figure>
+
 "I just sat down. What are you in the middle of?"
 "My camera is pointing at a messy shelf. What is behind you that you are willing to show?"
 "I have about fifteen minutes. Is that all right?"

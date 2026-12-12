@@ -31,6 +31,12 @@ Day 1 was a greeting. Day 2 is an ordinary day. Learn the 10 words, then read th
 | early | ER-lee | before the usual time | I start early. |
 | usually | YOO-zhoo-uh-lee | on most days | I usually walk. |
 
+
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/day-2-your-day/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="A morning and evening pair illustrates two short phrases about a daily routine.">
+  <figcaption>Change just one detail to make each line about your actual day.</figcaption>
+</figure>
+
 ## Conversation
 
 An: Good morning. I usually start early.
