@@ -46,3 +46,7 @@
 @media(max-width:365px){
   .edition-topic-grid { grid-template-columns:minmax(0,1fr); }
 }
+
+.fiction-spotlight { padding:clamp(1rem,3vw,1.65rem); border:1px solid #74485c; border-radius:16px; background:#331e30; }
+.fiction-spotlight .edition-section-heading { margin-bottom:0; }
+.fiction-spotlight .edition-label { color:#ffc0ce; margin-bottom:.35rem; }
