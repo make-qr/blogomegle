@@ -1,21 +1,13 @@
 <header class="site-header">
-  <div class="container header-inner">
-    <a class="brand blog-brand" href="{{ '/' | relative_url }}">
-      <img class="blog-brand-mark" src="{{ '/assets/images/omeglechat-blog-mark.svg' | relative_url }}" alt="" width="42" height="42" decoding="async">
+  <div class="container header-inner blog-header-inner">
+    <a class="brand blog-brand" href="{{ '/' | relative_url }}" aria-label="OmegleChat Blog home">
+      <img class="blog-brand-mark" src="{{ '/assets/images/omeglechat-blog-mark.svg' | relative_url }}" alt="" width="36" height="36" decoding="async">
       <span class="blog-brand-wordmark"><strong>OmegleChat</strong><small>Blog</small></span>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="site-nav" id="site-nav" aria-label="Main">
-      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
-      <a href="{{ '/random-video-chat/' | relative_url }}">Video chat</a>
-      <a href="{{ '/meet-connect/' | relative_url }}">Meet</a>
-      <a href="{{ '/culture-people/' | relative_url }}">Culture</a>
-      <a href="{{ '/social-psychology/' | relative_url }}">Connection</a>
-      <a href="{{ '/online-safety/' | relative_url }}">Safety</a>
-      <a href="{{ '/english-practice/' | relative_url }}">English</a>
-      <a href="{{ site.chat_url }}" class="nav-cta chat-cta-link" data-cta="chat" data-cta-placement="nav">Start chat</a>
+    <nav class="blog-header-nav" aria-label="Main navigation">
+      <a class="blog-header-link" href="{{ '/posts/' | relative_url }}"{% if page.url == '/posts/' or page.layout == 'post' %} aria-current="{% if page.url == '/posts/' %}page{% else %}location{% endif %}"{% endif %}>Articles</a>
+      <a class="blog-header-link" href="{{ '/online-safety/' | relative_url }}"{% if page.url == '/online-safety/' %} aria-current="page"{% endif %}>Safety</a>
+      <a class="blog-header-chat chat-cta-link" href="{{ site.chat_url }}" aria-label="Start chat" data-cta="chat" data-cta-placement="nav">Chat <span aria-hidden="true">↗</span></a>
     </nav>
   </div>
 </header>

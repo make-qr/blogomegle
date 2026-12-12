@@ -55,13 +55,12 @@ image: "/assets/images/editorial/late-night-texting-social.jpg"
     <a href="{{ '/online-safety/' | relative_url }}"><strong>Online safety</strong><small>Know what to share, what to keep private, and when to leave.</small></a>
     <a href="{{ '/culture-people/' | relative_url }}"><strong>Culture &amp; people</strong><small>Conversations across backgrounds and borders.</small></a>
     <a href="{{ '/random-video-chat/' | relative_url }}"><strong>Video chat</strong><small>How it works and how to get comfortable on camera.</small></a>
-    <a href="{{ '/english-practice/' | relative_url }}"><strong>English practice</strong><small>Simple words and short conversations to try.</small></a>
   </div>
 </nav>
 
 {% include ad-leaderboard.html %}
 
-{% assign sections = "social-psychology|Connection|On friendships that start online and what keeps them going.,meet-connect|Meet and connect|Practical ideas for the first minute and what comes after.,online-safety|Online safety|Boundaries and small choices that make a difference.,culture-people|Culture and people|A different background can change how the same words land.,random-video-chat|Random video chat|Plain answers before you turn on your camera.,english-practice|English practice|Short conversations and everyday vocabulary." | split: "," %}
+{% assign sections = "social-psychology|Connection|On friendships that start online and what keeps them going.,meet-connect|Meet and connect|Practical ideas for the first minute and what comes after.,online-safety|Online safety|Boundaries and small choices that make a difference.,culture-people|Culture and people|A different background can change how the same words land.,random-video-chat|Random video chat|Plain answers before you turn on your camera." | split: "," %}
 {% for section in sections %}
   {% assign fields = section | split: "|" %}
   {% assign pillar = fields[0] %}
