@@ -3,7 +3,7 @@ layout: default
 title: "Online Friendship, Conversation & Safety"
 description: "Explore stories about online friendship, starting better conversations, and staying safe when you meet people online."
 full_width: true
-image: "/assets/images/posts/we-talk-every-night/hero.svg"
+image: "/assets/images/editorial/late-night-texting-social.jpg"
 ---
 {% assign featured = site.posts | where: "slug", "we-talk-every-night" | first %}
 {% unless featured %}
@@ -23,8 +23,17 @@ image: "/assets/images/posts/we-talk-every-night/hero.svg"
   </div>
   {% if featured %}
   <article class="edition-feature">
+    {% if featured.slug == 'we-talk-every-night' %}
+    <img class="edition-feature-image"
+      src="{{ '/assets/images/editorial/late-night-texting-960.webp' | relative_url }}"
+      srcset="{{ '/assets/images/editorial/late-night-texting-480.webp' | relative_url }} 480w, {{ '/assets/images/editorial/late-night-texting-960.webp' | relative_url }} 960w"
+      sizes="(max-width: 740px) calc(100vw - 4.25rem), (max-width: 1120px) 43vw, 470px"
+      alt="A plum-colored mug and a glowing phone on a rainy windowsill at night."
+      width="960" height="504" fetchpriority="high" decoding="async">
+    {% else %}
     {% include post-cover.html post=featured %}
     <img class="edition-feature-image" src="{{ cover_src }}" alt="{{ featured.hero_alt | default: featured.title | escape }}" width="1200" height="630" fetchpriority="high" decoding="async">
+    {% endif %}
     <div class="edition-feature-copy">
       <p class="edition-label">Editor’s pick{% if featured.category %} <span aria-hidden="true">·</span> {{ featured.category | escape }}{% endif %}</p>
       <h2><a href="{{ featured.url | relative_url }}">{{ featured.title | escape }}</a></h2>
