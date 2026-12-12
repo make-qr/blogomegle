@@ -1,4 +1,4 @@
-{% unless page.layout == 'post' and site.adsense.posts_enabled == false %}
+{% if site.adsense.enabled == true %}
 {% assign slot = include.slot | default: site.adsense.slots.leaderboard %}
 {% if site.adsense.client and slot %}
 <aside class="blog-ad blog-ad-leaderboard" aria-label="Advertisement">
@@ -11,4 +11,4 @@
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </aside>
 {% endif %}
-{% endunless %}
+{% endif %}
