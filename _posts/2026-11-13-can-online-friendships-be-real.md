@@ -19,8 +19,8 @@ hero_alt: "Can Online Friendships Become Real Friendships?"
 Yes, with a condition. An online friendship is real when missing the person would matter, and when you both behave as if it would. A good hour is not that yet.
 
 <figure class="article-inline-visual" markdown="0">
-  <img src="/assets/images/posts/can-online-friendships-be-real/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="An easy first conversation is contrasted with repeated contact and respect for boundaries.">
-  <figcaption>Look for the small signs over time: who remembers an old detail, follows through, or handles a change of plan kindly?</figcaption>
+  <img src="/assets/images/posts/can-online-friendships-be-real/friends-video-call.webp" width="840" height="441" loading="lazy" decoding="async" alt="Two friends smile during a video call from a kitchen table at dusk.">
+  <figcaption>Illustration: a quiet catch-up after an ordinary day.</figcaption>
 </figure>
 
 The signs are dull and reliable. They remember a detail you did not repeat. They say when they cannot talk. They do not ask for money, codes, or secrecy from everyone you know. You can disagree without the conversation becoming a threat.

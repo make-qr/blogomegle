@@ -18,11 +18,6 @@ hero_alt: "How to Stay Safe When Video Chatting with Strangers"
 
 OmegleChat is for adults 18 and over. Do not use it if you are younger, and do not keep a conversation going if you believe the other person is a minor. End it and use Report. Do not investigate.
 
-<figure class="article-inline-visual" markdown="0">
-  <img src="/assets/images/posts/stay-safe-on-video-chat/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="Two video chat safety steps: check what is behind you, and leave or report if you feel unsafe.">
-  <figcaption>Check the frame before joining. Once you’re in, you can leave without waiting for someone’s permission.</figcaption>
-</figure>
-
 Before you start, look at the frame. No documents, no school names, no mail, no children, no workplace badges. Use a background that could be anyone's wall.
 
 During the call, do not share your full name, address, workplace, daily route, or a code from your phone. Do not move the chat to a promise of money. A person who needs your bank details in the first meeting does not need a second meeting.

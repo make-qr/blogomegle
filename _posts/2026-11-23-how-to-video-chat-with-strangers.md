@@ -18,11 +18,6 @@ hero_alt: "How to Video Chat with Strangers Online"
 
 Use a current browser on a phone or a computer. Chrome, Safari, Firefox, and the mobile browser are enough. You do not install an app for the OmegleChat website.
 
-<figure class="article-inline-visual" markdown="0">
-  <img src="/assets/images/posts/how-to-video-chat-with-strangers/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="A camera and exit icon illustrate checking permissions and ending a video conversation when you choose.">
-  <figcaption>You can test your camera with a neutral background and still choose text if you’re not comfortable with video.</figcaption>
-</figure>
-
 Sit where you can be overheard only by people you accept in the room. A random stranger should not meet your roommate by accident, and a child should not be in the frame. This product is for adults 18 and over.
 
 Choose Video Chat, then a region. Allow the camera and microphone when the browser asks. If you deny the camera, the video session cannot start. Text chat does not need either permission.

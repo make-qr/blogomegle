@@ -18,11 +18,6 @@ hero_alt: "How to Make Friends with People Around the World"
 
 Meeting someone from another country is easy on a random chat. Becoming friends with them is slower. Friendship is repetition plus reliability. One sparkling call is not that.
 
-<figure class="article-inline-visual" markdown="0">
-  <img src="/assets/images/posts/make-friends-around-the-world/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="A clock and a music note suggest agreeing on a time zone and sharing something low-stakes.">
-  <figcaption>If you suggest a second conversation, name both local times so nobody has to guess.</figcaption>
-</figure>
-
 If the first talk is good, suggest a second with a time. "Same day next week, text only if video is hard" is a plan. Trading apps can wait until you would notice if they did not show up.
 
 Ask about their week, not their nation. People are tired of representing 80 million neighbors. You can still learn. "What did lunch look like?" teaches more than "Tell me about your culture."

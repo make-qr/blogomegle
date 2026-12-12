@@ -18,11 +18,6 @@ hero_alt: "How to Choose a Random Video Chat Site"
 
 People search for the "best" random video chat site because the category is crowded and uneven. A ranking that pretends to have tested every brand this week is usually an ad. Use a checklist instead.
 
-<figure class="article-inline-visual" markdown="0">
-  <img src="/assets/images/posts/how-to-choose-a-random-video-chat/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="A guide to reading a video chat service’s rules and checking the controls before joining.">
-  <figcaption>If you cannot find these details until after giving camera access, choose a service that explains them up front.</figcaption>
-</figure>
-
 Ask four questions. Is it only for adults, and does it check age before the chat? Can you leave in one click? Are Report and Block separate, so you can describe harm and also refuse a rematch? Does the chat run in the browser without an account, or does it demand a download first?
 
 OmegleChat answers those questions this way. It is 18+ only. You enter a year of birth before you are matched. Next ends the conversation. Report and Block are different controls. The website chat does not ask you to create an account. Video needs a camera and microphone. Text does not.

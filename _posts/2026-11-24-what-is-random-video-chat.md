@@ -18,11 +18,6 @@ hero_alt: "What Is Random Video Chat and How Does It Work?"
 
 A random video chat is a live camera conversation with one stranger at a time. You do not pick the person from a profile grid. A matcher pairs you with someone else who is waiting in a compatible line.
 
-<figure class="article-inline-visual" markdown="0">
-  <img src="/assets/images/posts/what-is-random-video-chat/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="A simple diagram shows waiting for a random chat match and ending the resulting call at any time.">
-  <figcaption>You don’t select someone from a profile grid. The service matches two people who are waiting.</figcaption>
-</figure>
-
 On OmegleChat that line is simple. You choose video or text, then Domestic, International, or Any. Domestic looks in your country first. International looks elsewhere first. Any starts worldwide. If a narrower line is empty, the search can widen. You confirm you are 18 or older, allow the camera and microphone for video, and wait until another adult is ready.
 
 There is no account, no public profile, and no saved transcript of the website chat. The browser keeps a device id so Block can avoid the same pair. The other person can see a country name, not your home address. A live video connection can still reveal a network address to the other browser. That is how WebRTC works. Treat the call as public.

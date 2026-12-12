@@ -18,11 +18,6 @@ hero_alt: "How to Talk to Strangers Online"
 
 Talking to a stranger online is a skill, and it is ordinary. You already do a smaller version with a cashier or a seatmate. The screen removes the shared room, so you have to offer the room yourself.
 
-<figure class="article-inline-visual" markdown="0">
-  <img src="/assets/images/posts/how-to-talk-to-strangers-online/in-brief.svg" width="720" height="420" loading="lazy" decoding="async" alt="The first speaker offers a small everyday detail and then asks one simple question.">
-  <figcaption>Giving a little context yourself makes the next question sound less like an interview.</figcaption>
-</figure>
-
 Start with where you are in the moment, not who you are on paper. "I'm between tasks" or "I'm walking to the kettle" gives the other person a picture. Then ask one question they can answer without a confession. Food, weather they can see, a sound in the room, a plan for the next hour.
 
 Match their length. If they write one line, do not send a paragraph. If they ask you something, answer it before you ask another. A conversation is a trade.
