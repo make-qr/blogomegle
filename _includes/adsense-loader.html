@@ -1,4 +1,6 @@
+{% unless page.layout == 'post' and site.adsense.posts_enabled == false %}
 {% if site.adsense.client %}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense.client }}"
      crossorigin="anonymous"></script>
 {% endif %}
+{% endunless %}

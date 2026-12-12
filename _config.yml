@@ -21,6 +21,7 @@ chat_url: https://omeglechat.online/
 
 # AdSense — same account as omeglechat.online (ads-config.js)
 adsense:
+  posts_enabled: false # Restore to true to re-enable ads on articles only.
   client: ca-pub-4590108196186345
   slots:
     leaderboard: "7974813655"
