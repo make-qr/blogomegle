@@ -1,6 +1,7 @@
 ---
 layout: default
 title: All articles
+description: "Browse OmegleChat Blog’s full archive of articles about meeting people, building online friendships, starting conversations, and staying safe."
 permalink: /posts/
 full_width: true
 page_kind: archive

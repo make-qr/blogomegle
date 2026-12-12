@@ -1,11 +1,10 @@
 ---
 layout: default
-title: "The Human Connection"
-description: "Read stories, essays, and practical guides about making friends, talking online, and staying safe. An independent blog from OmegleChat."
+title: "Online Friendship, Conversation & Safety"
+description: "Explore stories about online friendship, starting better conversations, and staying safe when you meet people online."
 full_width: true
+image: "/assets/images/posts/we-talk-every-night/hero.svg"
 ---
-<style>{% include home-editorial.css %}</style>
-
 {% assign featured = site.posts | where: "slug", "we-talk-every-night" | first %}
 {% unless featured %}
   {% assign featured = site.posts | where: "pillar", "social-psychology" | first %}
@@ -14,8 +13,8 @@ full_width: true
 <section class="edition-hero" aria-labelledby="edition-title">
   <div class="edition-intro">
     <p class="edition-label"><span></span> The Human Connection</p>
-    <h1 id="edition-title">Good stories.<br>Better <em>conversations.</em></h1>
-    <p class="edition-lead">A small magazine about how strangers become friends, what gets lost in a text, and what it takes to feel close online.</p>
+    <h1 id="edition-title">Stories about <em>connecting online.</em></h1>
+    <p class="edition-lead">Good stories. Better conversations. Read about how strangers become friends, what gets lost in a text, and how to stay safe online.</p>
     <div class="edition-actions">
       <a class="edition-button" href="#browse-topics">Explore the blog <span aria-hidden="true">↓</span></a>
       <a class="edition-quiet chat-cta-link" href="{{ site.chat_url }}" data-cta="chat" data-cta-placement="hero">Start chat <span aria-hidden="true">↗</span></a>
