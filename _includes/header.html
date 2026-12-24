@@ -1,8 +1,8 @@
 <header class="site-header">
   <div class="container header-inner blog-header-inner">
     <a class="brand blog-brand" href="{{ '/' | relative_url }}" aria-label="OmegleChat Blog home">
-      <img class="blog-brand-mark" src="{{ '/assets/images/omeglechat-blog-mark.svg' | relative_url }}" alt="" width="36" height="36" decoding="async">
-      <span class="blog-brand-wordmark"><strong>OmegleChat</strong><small>Blog</small></span>
+      <img class="blog-brand-logo" src="{{ '/assets/images/brand/logo-on-dark.svg' | relative_url }}" alt="OmegleChat" width="193" height="34" decoding="async">
+      <span class="blog-brand-label">Blog</span>
     </a>
     <nav class="blog-header-nav" aria-label="Main navigation">
       <a class="blog-header-link" href="{{ '/posts/' | relative_url }}"{% if page.url == '/posts/' or page.layout == 'post' %} aria-current="{% if page.url == '/posts/' %}page{% else %}location{% endif %}"{% endif %}>Articles</a>
