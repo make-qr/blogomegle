@@ -4,6 +4,7 @@ date: 2026-11-11
 last_modified_at: 2026-12-24
 slug: stay-safe-on-video-chat
 permalink: /stay-safe-on-video-chat/
+canonical_url: https://omeglechat.online/guides/is-random-video-chat-safe/
 excerpt: "What a stranger can see, what to keep out of frame, how scams usually start, and what to do if someone threatens you."
 author: "OmegleChat Editorial"
 author_slug: omeglechat-editorial
