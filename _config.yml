@@ -45,6 +45,20 @@ defaults:
       type: pages
     values:
       layout: page
+      image:
+        path: "/assets/images/covers/omeglechat-blog.png"
+        width: 1200
+        height: 630
+        alt: "Two people in video chat windows."
+  - scope:
+      path: "fiction"
+      type: pages
+    values:
+      image:
+        path: "/assets/images/covers/the-stranger-who-became-my-world.png"
+        width: 1200
+        height: 630
+        alt: "Cover of The Stranger Who Became My World, with two people in video chat windows at night."
 
 exclude:
   - Gemfile

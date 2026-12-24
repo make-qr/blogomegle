@@ -11,9 +11,9 @@ category_slug: social-psychology
 pillar: social-psychology
 format: article
 tags: [social-psychology]
-image: "/assets/images/posts/why-people-talk-to-strangers/hero.svg"
-hero_image: "/assets/images/posts/why-people-talk-to-strangers/hero.svg"
-hero_alt: "Why Do People Enjoy Talking to Strangers?"
+image: "/assets/images/posts/why-people-talk-to-strangers/hero.png"
+hero_image: "/assets/images/posts/why-people-talk-to-strangers/hero.png"
+hero_alt: "Two people in video chat windows with a speech bubble."
 ---
 
 People talk to strangers because a stranger has not sorted them yet. A friend already knows the job, the breakup, the opinion you are tired of repeating. A stranger meets the sentence you choose today.
@@ -22,8 +22,11 @@ That freedom is pleasant. It is also thin. The stranger cannot comfort you with 
 
 Some people are practicing a language. Some are awake in a quiet house. Some are curious what a person in another time zone had for dinner. Those are decent reasons. Using a stranger to say things you would not say to someone who could find you is a worse reason. The screen is not a mask that deletes consequences. You can still hurt someone, and you can still be recorded.
 
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/why-people-talk-to-strangers/dinner-question.webp" width="1200" height="630" loading="lazy" decoding="async" alt="Two people on a video chat. One asks what the other had for dinner. The answer is soup, on a rainy night.">
+</figure>
+
 Enjoy the talk. Then notice whether you feel steadier or more restless when it ends. If every call leaves you more hungry, the format is feeding the feeling instead of answering it. Take a week off and see. A tool you cannot pause is no longer a pastime.
 
 
 {% include chat-cta.html %}
-

@@ -11,14 +11,18 @@ category_slug: online-safety
 pillar: online-safety
 format: article
 tags: [online-safety]
-image: "/assets/images/posts/privacy-tips-for-chat/hero.svg"
-hero_image: "/assets/images/posts/privacy-tips-for-chat/hero.svg"
-hero_alt: "What Not to Share on a Random Chat"
+image: "/assets/images/posts/privacy-tips-for-chat/hero.png"
+hero_image: "/assets/images/posts/privacy-tips-for-chat/hero.png"
+hero_alt: "Two people in video chat windows with a padlock."
 ---
 
 Privacy on a random chat is a set of refusals you can say politely.
 
 Do not give a full name. A first name is already optional. Do not give a phone number, a workplace, a school, or a neighborhood specific enough to walk to. Do not show mail, badges, or a screen with accounts open. Do not read out a verification code. Anyone who asks for a code is trying to enter something that belongs to you.
+
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/privacy-tips-for-chat/keep-private.webp" width="1200" height="630" loading="lazy" decoding="async" alt="Four things to keep out of a random chat: mail and addresses, work or school ID, bank details, and phone codes.">
+</figure>
 
 Do not send a photo to prove you are real. The live camera is already a photo stream. An extra picture is a file you cannot get back. Do not accept a file you did not ask for.
 
@@ -30,4 +34,3 @@ If something felt wrong, Report it. If you simply do not want that person again,
 
 
 {% include chat-cta.html %}
-

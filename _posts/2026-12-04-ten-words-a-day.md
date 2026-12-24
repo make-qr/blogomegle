@@ -10,9 +10,9 @@ category: "English practice"
 category_slug: english-practice
 pillar: english-practice
 format: article
-image: "/assets/images/posts/ten-words-a-day/hero.svg"
-hero_image: "/assets/images/posts/ten-words-a-day/hero.svg"
-hero_alt: "Ten English Words, Then a Short Conversation"
+image: "/assets/images/posts/ten-words-a-day/hero.png"
+hero_image: "/assets/images/posts/ten-words-a-day/hero.png"
+hero_alt: "Two people in video chat windows with an open word book."
 tags: [english-practice]
 ---
 
@@ -21,6 +21,10 @@ One day has two parts. First, 10 words. Then a short conversation that is built 
 This is practice for adults. It is not a certificate, not a class, and not a promise that the next person on OmegleChat speaks English as a first language. The site does not filter by language. The other adult might be learning too, or they might not want to practice.
 
 ## How to use a day
+
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/ten-words-a-day/daily-steps.webp" width="1200" height="630" loading="lazy" decoding="async" alt="Four steps for one day: read 10 words, cover the meanings, read the talk, then try a text chat.">
+</figure>
 
 1. Read the 10 words and the example sentences out loud.
 2. Cover the meanings and say each word once from memory.

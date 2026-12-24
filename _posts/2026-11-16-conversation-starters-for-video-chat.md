@@ -11,12 +11,16 @@ category_slug: meet-connect
 pillar: meet-connect
 format: article
 tags: [meet-connect]
-image: "/assets/images/posts/conversation-starters-for-video-chat/hero.svg"
-hero_image: "/assets/images/posts/conversation-starters-for-video-chat/hero.svg"
-hero_alt: "Conversation Starters for a Random Video Chat"
+image: "/assets/images/posts/conversation-starters-for-video-chat/hero.png"
+hero_image: "/assets/images/posts/conversation-starters-for-video-chat/hero.png"
+hero_alt: "Two people in video chat windows with a bubble that says Hi."
 ---
 
 On video, silence feels longer than it is. Have three openers you can say without performing.
+
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/conversation-starters-for-video-chat/three-openers.webp" width="1200" height="630" loading="lazy" decoding="async" alt="Three openers in speech bubbles: What is in your cup? What can you hear right now? What made you open this tab?">
+</figure>
 
 "I just sat down. What are you in the middle of?"
 "My camera is pointing at a messy shelf. What is behind you that you are willing to show?"
@@ -35,4 +39,3 @@ If they flirt and you do not want that, say "I'd rather keep this ordinary." If 
 
 
 {% include chat-cta.html %}
-

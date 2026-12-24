@@ -11,12 +11,16 @@ category_slug: random-video-chat
 pillar: random-video-chat
 format: article
 tags: [random-video-chat]
-image: "/assets/images/posts/free-random-video-chat-without-registration/hero.svg"
-hero_image: "/assets/images/posts/free-random-video-chat-without-registration/hero.svg"
-hero_alt: "Free Random Video Chat Without Registration"
+image: "/assets/images/posts/free-random-video-chat-without-registration/hero.png"
+hero_image: "/assets/images/posts/free-random-video-chat-without-registration/hero.png"
+hero_alt: "Two people in video chat windows with a crossed-out form."
 ---
 
 "No registration" means you do not create an email login to start. On OmegleChat you open the site, pick video or text, confirm your year of birth, and wait for one other adult.
+
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/free-random-video-chat-without-registration/start-without-account.webp" width="1200" height="630" loading="lazy" decoding="async" alt="Three steps without an account: pick video or text, enter your birth year, and wait for one adult.">
+</figure>
 
 It does not mean the site knows nothing. The browser keeps a device id, your year of birth, and the mode you chose, so the age check and Block can work on that device. Website messages are relayed live and are not kept as a transcript. Your pair can see a country, not your street. Video can expose a network address through the call itself.
 
@@ -26,4 +30,3 @@ If a page asks you to install a mystery app, send a code, or pay to "unlock" the
 
 
 {% include chat-cta.html %}
-

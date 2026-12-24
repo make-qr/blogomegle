@@ -11,12 +11,16 @@ category_slug: meet-connect
 pillar: meet-connect
 format: article
 tags: [meet-connect]
-image: "/assets/images/posts/questions-to-ask-a-stranger/hero.svg"
-hero_image: "/assets/images/posts/questions-to-ask-a-stranger/hero.svg"
-hero_alt: "Questions to Ask a Stranger on Video Chat"
+image: "/assets/images/posts/questions-to-ask-a-stranger/hero.png"
+hero_image: "/assets/images/posts/questions-to-ask-a-stranger/hero.png"
+hero_alt: "Two people in video chat windows with a question mark bubble."
 ---
 
 A good question can be answered without a biography. Use one, then listen. These are starters, not a script you have to finish.
+
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/questions-to-ask-a-stranger/five-topics.webp" width="1200" height="630" loading="lazy" decoding="async" alt="Five easy topics for questions: the room, the day, taste, place, and people.">
+</figure>
 
 The room. What can you see without turning around? Is it loud or quiet where you are? What did you eat last? Are you at a table or on a sofa?
 
@@ -32,4 +36,3 @@ Stop if the other person gives short answers twice. Stop if a question is about 
 
 
 {% include chat-cta.html %}
-

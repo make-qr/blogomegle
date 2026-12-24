@@ -11,12 +11,16 @@ category_slug: random-video-chat
 pillar: random-video-chat
 format: article
 tags: [random-video-chat]
-image: "/assets/images/posts/how-to-video-chat-with-strangers/hero.svg"
-hero_image: "/assets/images/posts/how-to-video-chat-with-strangers/hero.svg"
-hero_alt: "How to Video Chat with Strangers Online"
+image: "/assets/images/posts/how-to-video-chat-with-strangers/hero.png"
+hero_image: "/assets/images/posts/how-to-video-chat-with-strangers/hero.png"
+hero_alt: "Two people in video chat windows with a play button."
 ---
 
 Use a current browser on a phone or a computer. Chrome, Safari, Firefox, and the mobile browser are enough. You do not install an app for the OmegleChat website.
+
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/how-to-video-chat-with-strangers/video-chat-steps.webp" width="1200" height="630" loading="lazy" decoding="async" alt="Four steps: open the browser, allow the camera, say hello, and leave when you want.">
+</figure>
 
 Sit where you can be overheard only by people you accept in the room. A random stranger should not meet your roommate by accident, and a child should not be in the frame. This product is for adults 18 and over.
 
@@ -30,4 +34,3 @@ If the call feels wrong, press Next. You can also say "I'm done" and then leave.
 {% include chat-cta.html %}
 
 After you leave, you do not need to check whether they were "actually fine." The feeling was enough reason to go.
-

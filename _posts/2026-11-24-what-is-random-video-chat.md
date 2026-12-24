@@ -11,12 +11,16 @@ category_slug: random-video-chat
 pillar: random-video-chat
 format: article
 tags: [random-video-chat]
-image: "/assets/images/posts/what-is-random-video-chat/hero.svg"
-hero_image: "/assets/images/posts/what-is-random-video-chat/hero.svg"
-hero_alt: "What Is Random Video Chat and How Does It Work?"
+image: "/assets/images/posts/what-is-random-video-chat/hero.png"
+hero_image: "/assets/images/posts/what-is-random-video-chat/hero.png"
+hero_alt: "Two people in video chat windows with a question mark bubble."
 ---
 
 A random video chat is a live camera conversation with one stranger at a time. You do not pick the person from a profile grid. A matcher pairs you with someone else who is waiting in a compatible line.
+
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/what-is-random-video-chat/one-match.webp" width="1200" height="630" loading="lazy" decoding="async" alt="Two adults joined by one match in the middle, labelled one match at a time.">
+</figure>
 
 On OmegleChat that line is simple. You choose video or text, then Domestic, International, or Any. Domestic looks in your country first. International looks elsewhere first. Any starts worldwide. If a narrower line is empty, the search can widen. You confirm you are 18 or older, allow the camera and microphone for video, and wait until another adult is ready.
 
@@ -30,4 +34,3 @@ OmegleChat is not the old Omegle service and is not affiliated with it. Omegle c
 {% include chat-cta.html %}
 
 If you want to try it, start from the chat page, not from a list of other brands. One person, one conversation, and a way out.
-

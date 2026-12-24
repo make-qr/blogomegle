@@ -720,7 +720,6 @@ article.page-static .toc-table th {
   width: 100%;
   height: auto;
   display: block;
-  max-height: 420px;
   object-fit: cover;
 }
 
@@ -1059,3 +1058,7 @@ body.page-post {
 }
 .comments strong { display: block; margin-bottom: 0.25rem; }
 .comments p { color: var(--text); }
+
+.article-inline-visual { margin: 1.6rem 0; }
+.article-inline-visual img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+.article-inline-visual figcaption { margin-top: 0.5rem; font-size: 0.85rem; color: var(--text-muted); }

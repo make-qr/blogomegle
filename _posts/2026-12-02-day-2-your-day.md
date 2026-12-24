@@ -10,13 +10,17 @@ category: "English practice"
 category_slug: english-practice
 pillar: english-practice
 format: article
-image: "/assets/images/posts/day-2-your-day/hero.svg"
-hero_image: "/assets/images/posts/day-2-your-day/hero.svg"
-hero_alt: "Day 2: Ten Words for a Normal Day"
+image: "/assets/images/posts/day-2-your-day/hero.png"
+hero_image: "/assets/images/posts/day-2-your-day/hero.png"
+hero_alt: "Two people in video chat windows with a sun."
 tags: [english-practice]
 ---
 
 Day 1 was a greeting. Day 2 is an ordinary day. Learn the 10 words, then read the conversation. Keep [hello, name, from, and thanks](/english-practice/day-1-hello/) if you still want them. You do not have to throw yesterday away.
+
+<figure class="article-inline-visual" markdown="0">
+  <img src="/assets/images/posts/day-2-your-day/day-words.webp" width="1200" height="630" loading="lazy" decoding="async" alt="Picture cards for five words about a day: morning, work, lunch, home, and evening.">
+</figure>
 
 | Word | Sounds like | Meaning | Example |
 | --- | --- | --- | --- |
